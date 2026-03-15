@@ -21,7 +21,7 @@ AI Job Matcher is a FastAPI backend that compares a resume with a job descriptio
 ## Installation
 
 ## Clone repository
-git clone https://github.com/USERNAME/ai-job-matcher-api.git⁠� cd ai-job-matcher-api
+git clone https://github.com/gulamovzavohir04-max/ai-job-matcher-api.git cd ai-job-matcher-api
 
 ## Create virtual environment
 python -m venv venv
